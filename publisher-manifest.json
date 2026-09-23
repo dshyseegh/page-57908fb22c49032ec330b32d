@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "8599a39249515d1d3fa10f35",
+  "owner": "dshyseegh",
+  "repo": "page-57908fb22c49032ec330b32d",
+  "title": "tgcoach",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "57908fb22c49032ec330b32d",
+      "a": "tgcoach",
+      "b": "2027官方最新地址导航",
+      "entity": "tgcoach",
+      "brand": "tgcoach",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "58832d602b380f117dd24034920e99d1a46558d042e6503c3a7239b064a3a61b",
+      "content": {
+        "primary_entity": "tgcoach",
+        "keyword1": "tgcoach",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备类型选择客户端，Windows、macOS、Android、iOS 与路由器各有适配方式，订阅导入后即可使用。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "tgcoach 提供多档加速套餐与多端客户端配置，按设备与流量需求选择合适方案即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐，配置订阅",
+          "AI_DESCRIPTION": "，tgcoach 面向需要海外网络加速的用户，提供基础版、旗舰版与团队版三档订阅，覆盖每月 100GB 到 1000GB 流量、3 台到 20 台设备，并针对流媒体与游戏场景优化节点线路。选择套餐后，可依照对应客户端文档完成订阅导入，在 Windows、macOS、Android、iOS 和路由器上使用。",
+          "AI_FEATURES_INTRO": "套餐差异主要体现在流量、设备数与节点类型，按使用场景匹配即可。",
+          "AI_FEATURES_TITLE": "套餐与设备要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、支持 3 台设备，适合个人轻量浏览与基础流媒体需求。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB、支持 5 台设备，配 IPLC 专线与原生流媒体解锁，适合游戏与影音。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB、支持 20 台设备，VIP 高带宽节点与企业定制路由适合多人协作。",
+          "AI_FEATURE_TITLE_1": "轻量个人选择",
+          "AI_FEATURE_TITLE_2": "流媒体与游戏",
+          "AI_FEATURE_TITLE_3": "多人团队方案",
+          "AI_GUIDE_INTRO": "从挑选套餐到客户端配置，大致分为三步。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "tgcoach 提供海外网络加速订阅，按流量、设备数与节点类型分为基础版、旗舰版与团队版，可搭配 Windows、macOS、Android、iOS 及路由器客户端使用。",
+          "AI_HERO_SUBTITLE": "多档加速订阅，适配常用设备",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备数区分",
+          "AI_HIGHLIGHT_2": "支持流媒体与游戏线路优化",
+          "AI_HIGHLIGHT_3": "多平台客户端订阅导入",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量、需要同时在线的设备数量与线路类型，在基础版、旗舰版和团队版之间选择。",
+          "AI_STEP_TEXT_2": "确认设备系统对应的客户端类型，查看该客户端的版本与配置要求，确保系统满足运行条件。",
+          "AI_STEP_TEXT_3": "在客户端中依文档导入订阅链接，完成节点选择与连接测试，随后即可正常使用加速服务。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅使用",
+          "AI_VISUAL_TITLE": "tgcoach 加速订阅指南",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制、流量与付费周期。",
+          "AI_FAQ_QUESTION_1": "三档套餐的主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备并含 IPLC 专线与全节点流媒体解锁；团队版每月 1000GB、支持 20 台设备并提供 VIP 节点与企业定制路由。",
+          "AI_FAQ_QUESTION_2": "同时在线设备数量超了会怎样？",
+          "AI_FAQ_ANSWER_2": "各档套餐有明确的设备同时在线上限，基础版 3 台、旗舰版 5 台、团队版 20 台。超出上限时新设备可能无法连接，可升级到更高档位或先断开其他设备。",
+          "AI_FAQ_QUESTION_3": "年付比月付便宜多少？",
+          "AI_FAQ_ANSWER_3": "年付按 10 个月价格计：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，相比逐月支付节省约两个月费用，长期使用更合适。",
+          "AI_FAQ_QUESTION_4": "如何导入订阅到客户端？",
+          "AI_FAQ_ANSWER_4": "先在对应设备上安装合适的客户端，再按该客户端的使用文档把订阅信息导入，随后选择节点连接。不同系统的导入方式略有差异，以客户端文档为准。",
+          "AI_FAQ_QUESTION_5": "流量用完后可以继续用吗？",
+          "AI_FAQ_ANSWER_5": "每月流量按套餐额度计算，用完后当周期内可能无法继续使用，可等待下个周期重置或升级到流量更高的档位，旗舰版 300GB、团队版 1000GB 适合用量较大的用户。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "sfgyvyd.cn",
+    "host": "sfgyvyd.cn"
+  },
+  "file_hashes": {
+    "index.html": "dcf2a9488e8223f4d848cd1370a84d2e574885aa87b4e19867560b8f7193830d",
+    "sitemap.xml": "e4080836b8f13c346b3fb6611b6146d94d784df53b6cae674a12a8707541ff8c",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "bfc50a24f444dbf9d8a4bf3d2c3a6c8a83a81e50727b7c591d4321cc1b015df3",
+    "robots.txt": "4ac97b0eda411b5bd5da1dd9623cdcc666627c287abbced159bb2fb6ab04def8",
+    "42288932a72ec16287eb019c2b57bcc1.txt": "bc2127abfcbd857f9a2dd9fe0e6444d4b236a7bfcf5404072f1b0cc5e9a8277e"
+  },
+  "revision": "573ec74699eb7d22a1e73d064a7088fd00240d26c0b89455522c8cefd25a2c75"
+}
